@@ -163,7 +163,12 @@ return {
         -- Or from the main branch (uncomment the branch line and comment the version line)
         -- branch = "main",
         config = function()
-            require("jj").setup({})
+            require("jj").setup({
+                diff = {
+                    backend = 'diffview'
+                }
+            })
         end,
-    }
+    },
+    "sindrets/diffview.nvim"
 }
